@@ -1,5 +1,12 @@
 <odoo>
     <data noupdate="1" >
+    <!-- tag group -->
+    <record id="tax_group_taxes_ie" model="account.tax.group">
+        <field name="name">Taxes</field>
+        <field name="sequence">10</field>
+        <field name="country_id" ref="base.ie"/> 
+    </record>
+
         <!-- Tags -->   
         <record id="tag_baseT18S" model="account.account.tag">
             <field name="name">+baseT18S</field>
@@ -601,6 +608,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
                     (0, 0, {
                         'repartition_type': 'base',
@@ -646,6 +655,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
                     (0, 0, {
                         'repartition_type': 'base',
@@ -692,6 +703,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
                 (0, 0, {
                 'repartition_type': 'base',
@@ -738,6 +751,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -786,6 +801,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -846,6 +863,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">13.5%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -892,6 +911,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -950,6 +971,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1010,6 +1033,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">23%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1056,6 +1081,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1116,6 +1143,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1158,6 +1187,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1200,6 +1231,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1242,6 +1275,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1300,6 +1335,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1358,6 +1395,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1416,6 +1455,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1458,6 +1499,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1500,6 +1543,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">13.5%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1532,6 +1577,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">23%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1564,6 +1611,8 @@
             <field name="invoice_label">0%</field>
             <field name="amount_type">percent</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1607,6 +1656,8 @@
             <field name="invoice_label">0%</field>
             <field name="amount_type">percent</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1650,6 +1701,8 @@
             <field name="tax_scope">service</field>
             <field name="amount_type">percent</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_label">13.5%</field>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
@@ -1694,6 +1747,8 @@
             <field name="tax_scope">service</field>
             <field name="amount_type">percent</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_label">9%</field>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
@@ -1738,6 +1793,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">23%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
@@ -1782,6 +1839,8 @@
             <field name="amount_type">percent</field>
             <field name="invoice_label">0%</field>
             <field name="is_base_affected">True</field>
+<field name="tax_group_id" ref="tax_group_taxes_ie"/>
+<field name="country_id" ref="base.ie"/>
             <field name="invoice_repartition_line_ids" eval="[
     (0, 0, {
       'repartition_type': 'base',
