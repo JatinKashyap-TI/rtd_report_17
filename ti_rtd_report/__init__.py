@@ -75,8 +75,6 @@ def assign_tags_to_custom_taxes(env):
     {"tag": "+ES2", "tax_xml": "ti_rtd_report.T24_Reduced_rated_purchases_from_suppliers_EC_Services_13_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "base"},
     {"tag": "-ES2", "tax_xml": "ti_rtd_report.T24_Reduced_rated_purchases_from_suppliers_EC_Services_13_RC", "line_field": "refund_repartition_line_ids", "repartition_type": "base"},
 		
-    {"tag": "+ES2", "tax_xml": "ti_rtd_report.T8_Standard_Rated_EC_Goods_23pct_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "base"},
-    {"tag": "-ES2", "tax_xml": "ti_rtd_report.T8_Standard_Rated_EC_Goods_23pct_RC", "line_field": "refund_repartition_line_ids", "repartition_type": "base"},
 		
     # ==============================
     # +VOP Tags
@@ -218,11 +216,11 @@ def assign_tags_to_custom_taxes(env):
     {"tag": "+TSVG&S", "tax_xml": "ti_rtd_report.T1_23pct_Standard_Rate_Sales", "line_field": "invoice_repartition_line_ids", "repartition_type": "tax", "factor_percent": 100},
     {"tag": "-TSVG&S","tax_xml": "ti_rtd_report.T1_23pct_Standard_Rate_Sales","line_field": "refund_repartition_line_ids","repartition_type": "tax","factor_percent": 100},
     
-    {"tag": "+TSVG&S", "tax_xml": "ti_rtd_report.T60_Import_Services_23pct_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "tax", "factor_percent": -100},
-    {"tag": "-TSVG&S","tax_xml": "ti_rtd_report.T60_Import_Services_23pct_RC","line_field": "refund_repartition_line_ids","repartition_type": "tax","factor_percent": -100},
+    {"tag": "-TSVG&S", "tax_xml": "ti_rtd_report.T60_Import_Services_23pct_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "tax", "factor_percent": -100},
+    {"tag": "+TSVG&S","tax_xml": "ti_rtd_report.T60_Import_Services_23pct_RC","line_field": "refund_repartition_line_ids","repartition_type": "tax","factor_percent": -100},
     
-    {"tag": "+TSVG&S", "tax_xml": "ti_rtd_report.T61_Import_Goods_23pct_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "tax", "factor_percent": -100},
-    {"tag": "-TSVG&S","tax_xml": "ti_rtd_report.T61_Import_Goods_23pct_RC","line_field": "refund_repartition_line_ids","repartition_type": "tax","factor_percent": -100},
+    {"tag": "-TSVG&S", "tax_xml": "ti_rtd_report.T61_Import_Goods_23pct_RC", "line_field": "invoice_repartition_line_ids", "repartition_type": "tax", "factor_percent": -100},
+    {"tag": "+TSVG&S","tax_xml": "ti_rtd_report.T61_Import_Goods_23pct_RC","line_field": "refund_repartition_line_ids","repartition_type": "tax","factor_percent": -100},
     
     
     
